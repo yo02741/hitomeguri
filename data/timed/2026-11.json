@@ -546,6 +546,27 @@
     "updated_at": "2026-11-07T15:12:53+00:00"
   },
   {
+    "id": "jma-kaede-2026-名古屋",
+    "kind": "seasonal",
+    "category": "autumn_leaves",
+    "brand": "気象庁",
+    "title": {
+      "ja": "名古屋　かえで紅葉",
+      "zh_tw": "名古屋 楓葉轉紅"
+    },
+    "summary_zh": "名古屋的氣象台 11月28日 觀測到楓葉轉紅，與平年同日。",
+    "scope": "regional",
+    "prefectures": [
+      "aichi"
+    ],
+    "valid_from": "2026-11-28",
+    "valid_to": "2026-12-12",
+    "relevance": 0.0,
+    "source_url": "https://www.data.jma.go.jp/sakura/data/phn_014.html",
+    "source_label": "出典：気象庁ホームページ（生物季節観測）を加工して作成",
+    "updated_at": "2026-11-29T17:12:26+00:00"
+  },
+  {
     "id": "jma-kaede-2026-大分",
     "kind": "seasonal",
     "category": "autumn_leaves",
