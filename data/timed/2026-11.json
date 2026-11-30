@@ -315,6 +315,27 @@
     "updated_at": "2026-11-28T17:12:52+00:00"
   },
   {
+    "id": "jma-ichou-2026-甲府",
+    "kind": "seasonal",
+    "category": "autumn_leaves",
+    "brand": "気象庁",
+    "title": {
+      "ja": "甲府　いちょう黄葉",
+      "zh_tw": "甲府 銀杏轉黃"
+    },
+    "summary_zh": "甲府的氣象台 11月29日 觀測到銀杏轉黃，比平年晚 12 天。",
+    "scope": "regional",
+    "prefectures": [
+      "yamanashi"
+    ],
+    "valid_from": "2026-11-29",
+    "valid_to": "2026-12-13",
+    "relevance": 0.0,
+    "source_url": "https://www.data.jma.go.jp/sakura/data/phn_012.html",
+    "source_label": "出典：気象庁ホームページ（生物季節観測）を加工して作成",
+    "updated_at": "2026-11-30T21:41:08+00:00"
+  },
+  {
     "id": "jma-ichou-2026-盛岡",
     "kind": "seasonal",
     "category": "autumn_leaves",
