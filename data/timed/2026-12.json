@@ -21,6 +21,48 @@
     "updated_at": "2026-12-02T06:11:16+00:00"
   },
   {
+    "id": "jma-ichou-2026-岡山",
+    "kind": "seasonal",
+    "category": "autumn_leaves",
+    "brand": "気象庁",
+    "title": {
+      "ja": "岡山　いちょう黄葉",
+      "zh_tw": "岡山 銀杏轉黃"
+    },
+    "summary_zh": "岡山的氣象台 12月2日 觀測到銀杏轉黃，比平年晚 10 天。",
+    "scope": "regional",
+    "prefectures": [
+      "okayama"
+    ],
+    "valid_from": "2026-12-02",
+    "valid_to": "2026-12-16",
+    "relevance": 0.0,
+    "source_url": "https://www.data.jma.go.jp/sakura/data/phn_012.html",
+    "source_label": "出典：気象庁ホームページ（生物季節観測）を加工して作成",
+    "updated_at": "2026-12-03T10:43:31+00:00"
+  },
+  {
+    "id": "jma-ichou-2026-福岡",
+    "kind": "seasonal",
+    "category": "autumn_leaves",
+    "brand": "気象庁",
+    "title": {
+      "ja": "福岡　いちょう黄葉",
+      "zh_tw": "福岡 銀杏轉黃"
+    },
+    "summary_zh": "福岡的氣象台 12月2日 觀測到銀杏轉黃，比平年晚 12 天。",
+    "scope": "regional",
+    "prefectures": [
+      "fukuoka"
+    ],
+    "valid_from": "2026-12-02",
+    "valid_to": "2026-12-16",
+    "relevance": 0.0,
+    "source_url": "https://www.data.jma.go.jp/sakura/data/phn_012.html",
+    "source_label": "出典：気象庁ホームページ（生物季節観測）を加工して作成",
+    "updated_at": "2026-12-03T10:43:31+00:00"
+  },
+  {
     "id": "jma-kaede-2026-宇都宮",
     "kind": "seasonal",
     "category": "autumn_leaves",
@@ -61,6 +103,69 @@
     "source_url": "https://www.data.jma.go.jp/sakura/data/phn_014.html",
     "source_label": "出典：気象庁ホームページ（生物季節観測）を加工して作成",
     "updated_at": "2026-12-02T06:11:16+00:00"
+  },
+  {
+    "id": "jma-kaede-2026-松山",
+    "kind": "seasonal",
+    "category": "autumn_leaves",
+    "brand": "気象庁",
+    "title": {
+      "ja": "松山　かえで紅葉",
+      "zh_tw": "松山 楓葉轉紅"
+    },
+    "summary_zh": "松山的氣象台 12月2日 觀測到楓葉轉紅，比平年早 3 天。",
+    "scope": "regional",
+    "prefectures": [
+      "ehime"
+    ],
+    "valid_from": "2026-12-02",
+    "valid_to": "2026-12-16",
+    "relevance": 0.0,
+    "source_url": "https://www.data.jma.go.jp/sakura/data/phn_014.html",
+    "source_label": "出典：気象庁ホームページ（生物季節観測）を加工して作成",
+    "updated_at": "2026-12-03T10:43:31+00:00"
+  },
+  {
+    "id": "jma-kaede-2026-熊谷",
+    "kind": "seasonal",
+    "category": "autumn_leaves",
+    "brand": "気象庁",
+    "title": {
+      "ja": "熊谷　かえで紅葉",
+      "zh_tw": "熊谷 楓葉轉紅"
+    },
+    "summary_zh": "熊谷的氣象台 12月2日 觀測到楓葉轉紅，比平年晚 1 天。",
+    "scope": "regional",
+    "prefectures": [
+      "saitama"
+    ],
+    "valid_from": "2026-12-02",
+    "valid_to": "2026-12-16",
+    "relevance": 0.0,
+    "source_url": "https://www.data.jma.go.jp/sakura/data/phn_014.html",
+    "source_label": "出典：気象庁ホームページ（生物季節観測）を加工して作成",
+    "updated_at": "2026-12-03T10:43:31+00:00"
+  },
+  {
+    "id": "jma-kaede-2026-福井",
+    "kind": "seasonal",
+    "category": "autumn_leaves",
+    "brand": "気象庁",
+    "title": {
+      "ja": "福井　かえで紅葉",
+      "zh_tw": "福井 楓葉轉紅"
+    },
+    "summary_zh": "福井的氣象台 12月2日 觀測到楓葉轉紅，比平年晚 4 天。",
+    "scope": "regional",
+    "prefectures": [
+      "fukui"
+    ],
+    "valid_from": "2026-12-02",
+    "valid_to": "2026-12-16",
+    "relevance": 0.0,
+    "source_url": "https://www.data.jma.go.jp/sakura/data/phn_014.html",
+    "source_label": "出典：気象庁ホームページ（生物季節観測）を加工して作成",
+    "updated_at": "2026-12-03T10:43:31+00:00"
   },
   {
     "id": "jma-kaede-2026-静岡",
