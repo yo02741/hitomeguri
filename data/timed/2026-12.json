@@ -42,6 +42,27 @@
     "updated_at": "2026-12-03T10:43:31+00:00"
   },
   {
+    "id": "jma-ichou-2026-水戸",
+    "kind": "seasonal",
+    "category": "autumn_leaves",
+    "brand": "気象庁",
+    "title": {
+      "ja": "水戸　いちょう黄葉",
+      "zh_tw": "水戸 銀杏轉黃"
+    },
+    "summary_zh": "水戸的氣象台 12月3日 觀測到銀杏轉黃，比平年晚 12 天。",
+    "scope": "regional",
+    "prefectures": [
+      "ibaraki"
+    ],
+    "valid_from": "2026-12-03",
+    "valid_to": "2026-12-17",
+    "relevance": 0.0,
+    "source_url": "https://www.data.jma.go.jp/sakura/data/phn_012.html",
+    "source_label": "出典：気象庁ホームページ（生物季節観測）を加工して作成",
+    "updated_at": "2026-12-04T17:28:05+00:00"
+  },
+  {
     "id": "jma-ichou-2026-福岡",
     "kind": "seasonal",
     "category": "autumn_leaves",
@@ -126,6 +147,27 @@
     "updated_at": "2026-12-03T10:43:31+00:00"
   },
   {
+    "id": "jma-kaede-2026-松江",
+    "kind": "seasonal",
+    "category": "autumn_leaves",
+    "brand": "気象庁",
+    "title": {
+      "ja": "松江　かえで紅葉",
+      "zh_tw": "松江 楓葉轉紅"
+    },
+    "summary_zh": "松江的氣象台 12月3日 觀測到楓葉轉紅，比平年晚 9 天。",
+    "scope": "regional",
+    "prefectures": [
+      "shimane"
+    ],
+    "valid_from": "2026-12-03",
+    "valid_to": "2026-12-17",
+    "relevance": 0.0,
+    "source_url": "https://www.data.jma.go.jp/sakura/data/phn_014.html",
+    "source_label": "出典：気象庁ホームページ（生物季節観測）を加工して作成",
+    "updated_at": "2026-12-04T17:28:05+00:00"
+  },
+  {
     "id": "jma-kaede-2026-熊谷",
     "kind": "seasonal",
     "category": "autumn_leaves",
@@ -166,6 +208,27 @@
     "source_url": "https://www.data.jma.go.jp/sakura/data/phn_014.html",
     "source_label": "出典：気象庁ホームページ（生物季節観測）を加工して作成",
     "updated_at": "2026-12-03T10:43:31+00:00"
+  },
+  {
+    "id": "jma-kaede-2026-長崎",
+    "kind": "seasonal",
+    "category": "autumn_leaves",
+    "brand": "気象庁",
+    "title": {
+      "ja": "長崎　かえで紅葉",
+      "zh_tw": "長崎 楓葉轉紅"
+    },
+    "summary_zh": "長崎的氣象台 12月3日 觀測到楓葉轉紅，比平年早 4 天。",
+    "scope": "regional",
+    "prefectures": [
+      "nagasaki"
+    ],
+    "valid_from": "2026-12-03",
+    "valid_to": "2026-12-17",
+    "relevance": 0.0,
+    "source_url": "https://www.data.jma.go.jp/sakura/data/phn_014.html",
+    "source_label": "出典：気象庁ホームページ（生物季節観測）を加工して作成",
+    "updated_at": "2026-12-04T17:28:05+00:00"
   },
   {
     "id": "jma-kaede-2026-静岡",
