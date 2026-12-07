@@ -2691,6 +2691,7 @@
         "height": 1536
       }
     ],
+    "season_images": {},
     "external_ids": {
       "wikidata": "Q1039004",
       "osm": "node/2459202190"
@@ -2714,8 +2715,7 @@
       }
     ],
     "status": "published",
-    "updated_at": "2026-10-02",
-    "season_images": {}
+    "updated_at": "2026-10-02"
   },
   {
     "id": "wd-Q10449219",
@@ -3015,11 +3015,11 @@
     "featured": false,
     "score": 54.19,
     "summary": {
-      "text": "島根県立八雲立つ風土記の丘（しまねけんりつやくもたつふどきのおか）は島根県松江市大庭町にある風土記の丘（歴史公園・野外博物館）施設。",
+      "text": "島根県立八雲立つ風土記の丘（しまねけんりつやくもたつふどきのおか）は島根県松江市大庭町にある風土記の丘施設で、歴史公園と野外博物館で構成される。",
       "lang": "ja",
       "source_url": "https://ja.wikipedia.org/wiki/%E5%B3%B6%E6%A0%B9%E7%9C%8C%E7%AB%8B%E5%85%AB%E9%9B%B2%E7%AB%8B%E3%81%A4%E9%A2%A8%E5%9C%9F%E8%A8%98%E3%81%AE%E4%B8%98",
       "license": "CC BY-SA 4.0",
-      "fetched_at": "2026-09-28"
+      "fetched_at": "2026-12-07"
     },
     "images": [
       {
@@ -3416,6 +3416,7 @@
         "height": 3200
       }
     ],
+    "season_images": {},
     "external_ids": {
       "wikidata": "Q10896678"
     },
@@ -3426,8 +3427,7 @@
       }
     ],
     "status": "published",
-    "updated_at": "2026-09-28",
-    "season_images": {}
+    "updated_at": "2026-09-28"
   },
   {
     "id": "wd-Q109227267",
@@ -3852,6 +3852,7 @@
         "height": 2304
       }
     ],
+    "season_images": {},
     "external_ids": {
       "wikidata": "Q11284269"
     },
@@ -3862,8 +3863,7 @@
       }
     ],
     "status": "published",
-    "updated_at": "2026-09-28",
-    "season_images": {}
+    "updated_at": "2026-09-28"
   },
   {
     "id": "wd-Q11286282",
@@ -4385,11 +4385,11 @@
     "featured": false,
     "score": 53.31,
     "summary": {
-      "text": "中之島是日本島根縣隱岐群島中島前的一個島嶼，又名海士島（日語：あまとう），是隱岐郡海士町的主島。中之島面積32.31平方公里，周長89.1公里，島上人口約有2,400人。中之島對外的主要交通方式是渡船，島上的主要交通方式則是公車。",
+      "text": "中之島是日本島根縣隱岐諸島中島前的一個島嶼，又名海士島（日語：あまとう），是隱岐郡海士町的主島。中之島面積32.31平方公里，周長89.1公里，島上人口約有2,400人。中之島對外的主要交通方式是渡船，島上的主要交通方式則是公車。",
       "lang": "zh",
       "source_url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E4%B9%8B%E5%B3%B6_%28%E5%B3%B6%E6%A0%B9%E7%B8%A3%29",
       "license": "CC BY-SA 4.0",
-      "fetched_at": "2026-09-28"
+      "fetched_at": "2026-12-07"
     },
     "images": [
       {
@@ -4832,6 +4832,7 @@
         "height": 3000
       }
     ],
+    "season_images": {},
     "external_ids": {
       "wikidata": "Q11383231",
       "osm": "node/7460556085"
@@ -4851,8 +4852,7 @@
       }
     ],
     "status": "published",
-    "updated_at": "2026-09-28",
-    "season_images": {}
+    "updated_at": "2026-09-28"
   },
   {
     "id": "wd-Q11385133",
@@ -6500,6 +6500,7 @@
         "height": 3056
       }
     ],
+    "season_images": {},
     "external_ids": {
       "wikidata": "Q11462489",
       "osm": "way/317465587"
@@ -6515,8 +6516,7 @@
       }
     ],
     "status": "published",
-    "updated_at": "2026-09-28",
-    "season_images": {}
+    "updated_at": "2026-09-28"
   },
   {
     "id": "wd-Q11466267",
@@ -7865,17 +7865,6 @@
         "height": 1325
       }
     ],
-    "external_ids": {
-      "wikidata": "Q1151248"
-    },
-    "sources": [
-      {
-        "url": "https://www.wikidata.org/wiki/Q1151248",
-        "fetched_at": "2026-09-28"
-      }
-    ],
-    "status": "published",
-    "updated_at": "2026-10-02",
     "season_images": {
       "night": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Sunset_On_Lake_Shinji_%28100916655%29.jpeg/960px-Sunset_On_Lake_Shinji_%28100916655%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -7893,7 +7882,18 @@
         "width": 8192,
         "height": 1856
       }
-    }
+    },
+    "external_ids": {
+      "wikidata": "Q1151248"
+    },
+    "sources": [
+      {
+        "url": "https://www.wikidata.org/wiki/Q1151248",
+        "fetched_at": "2026-09-28"
+      }
+    ],
+    "status": "published",
+    "updated_at": "2026-10-02"
   },
   {
     "id": "wd-Q11516641",
@@ -8089,11 +8089,11 @@
     "featured": false,
     "score": 66.65,
     "summary": {
-      "text": "松江イングリッシュガーデン（まつえイングリッシュガーデン）は、島根県松江市西浜佐陀町にあった庭園。",
+      "text": "松江イングリッシュガーデン（まつえイングリッシュガーデン）は、島根県松江市西浜佐陀町にある庭園。通常時非公開であり、実質休園状態である。",
       "lang": "ja",
       "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%B1%9F%E3%82%A4%E3%83%B3%E3%82%B0%E3%83%AA%E3%83%83%E3%82%B7%E3%83%A5%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3",
       "license": "CC BY-SA 4.0",
-      "fetched_at": "2026-09-28"
+      "fetched_at": "2026-12-07"
     },
     "nearest_stations": [
       {
@@ -8545,6 +8545,16 @@
         "height": 3887
       }
     ],
+    "season_images": {
+      "panorama": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Eshiima_island_aerial_shoot.jpg/960px-Eshiima_island_aerial_shoot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "author": "ブルーノ・プラス",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Eshiima_island_aerial_shoot.jpg",
+        "width": 3648,
+        "height": 2736
+      }
+    },
     "external_ids": {
       "wikidata": "Q11550844"
     },
@@ -8559,17 +8569,7 @@
       }
     ],
     "status": "published",
-    "updated_at": "2026-09-28",
-    "season_images": {
-      "panorama": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Eshiima_island_aerial_shoot.jpg/960px-Eshiima_island_aerial_shoot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "author": "ブルーノ・プラス",
-        "license": "CC BY-SA 4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Eshiima_island_aerial_shoot.jpg",
-        "width": 3648,
-        "height": 2736
-      }
-    }
+    "updated_at": "2026-09-28"
   },
   {
     "id": "wd-Q11550847",
@@ -8926,6 +8926,16 @@
         "height": 3840
       }
     ],
+    "season_images": {
+      "night": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Yunotsuonsen01.jpg/960px-Yunotsuonsen01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "author": "Kuma83",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Yunotsuonsen01.jpg",
+        "width": 5472,
+        "height": 3648
+      }
+    },
     "external_ids": {
       "wikidata": "Q11562956"
     },
@@ -8936,17 +8946,7 @@
       }
     ],
     "status": "published",
-    "updated_at": "2026-09-28",
-    "season_images": {
-      "night": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Yunotsuonsen01.jpg/960px-Yunotsuonsen01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "author": "Kuma83",
-        "license": "CC BY-SA 4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Yunotsuonsen01.jpg",
-        "width": 5472,
-        "height": 3648
-      }
-    }
+    "updated_at": "2026-09-28"
   },
   {
     "id": "wd-Q11563417",
@@ -9301,6 +9301,7 @@
         "height": 2592
       }
     ],
+    "season_images": {},
     "external_ids": {
       "wikidata": "Q11568887",
       "osm": "way/934540615"
@@ -9316,8 +9317,7 @@
       }
     ],
     "status": "published",
-    "updated_at": "2026-09-28",
-    "season_images": {}
+    "updated_at": "2026-09-28"
   },
   {
     "id": "wd-Q11570699",
@@ -9359,6 +9359,16 @@
         "height": 1568
       }
     ],
+    "season_images": {
+      "panorama": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Mononobe_Jinja_-_2022_Jan_3_various_14_12_41_098000.jpeg/960px-Mononobe_Jinja_-_2022_Jan_3_various_14_12_41_098000.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "author": "Nesnad",
+        "license": "CC BY 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mononobe_Jinja_-_2022_Jan_3_various_14_12_41_098000.jpeg",
+        "width": 9466,
+        "height": 3842
+      }
+    },
     "external_ids": {
       "wikidata": "Q11570699",
       "osm": "way/931876069"
@@ -9378,17 +9388,7 @@
       }
     ],
     "status": "published",
-    "updated_at": "2026-09-28",
-    "season_images": {
-      "panorama": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Mononobe_Jinja_-_2022_Jan_3_various_14_12_41_098000.jpeg/960px-Mononobe_Jinja_-_2022_Jan_3_various_14_12_41_098000.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "author": "Nesnad",
-        "license": "CC BY 4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Mononobe_Jinja_-_2022_Jan_3_various_14_12_41_098000.jpeg",
-        "width": 9466,
-        "height": 3842
-      }
-    }
+    "updated_at": "2026-09-28"
   },
   {
     "id": "wd-Q11572397",
@@ -10590,6 +10590,16 @@
         "height": 2136
       }
     ],
+    "season_images": {
+      "winter": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Kounkaku_20170126.jpg/960px-Kounkaku_20170126.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "author": "Suicasmo",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kounkaku_20170126.jpg",
+        "width": 5184,
+        "height": 3456
+      }
+    },
     "external_ids": {
       "wikidata": "Q11613488",
       "osm": "way/412916152"
@@ -10605,17 +10615,7 @@
       }
     ],
     "status": "published",
-    "updated_at": "2026-09-28",
-    "season_images": {
-      "winter": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Kounkaku_20170126.jpg/960px-Kounkaku_20170126.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "author": "Suicasmo",
-        "license": "CC BY-SA 4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Kounkaku_20170126.jpg",
-        "width": 5184,
-        "height": 3456
-      }
-    }
+    "updated_at": "2026-09-28"
   },
   {
     "id": "wd-Q11618840",
@@ -10658,6 +10658,7 @@
         "height": 1064
       }
     ],
+    "season_images": {},
     "external_ids": {
       "wikidata": "Q11618840",
       "osm": "node/6229463685"
@@ -10673,8 +10674,7 @@
       }
     ],
     "status": "published",
-    "updated_at": "2026-09-28",
-    "season_images": {}
+    "updated_at": "2026-09-28"
   },
   {
     "id": "wd-Q11619350",
@@ -11678,6 +11678,7 @@
         "height": 2073
       }
     ],
+    "season_images": {},
     "external_ids": {
       "wikidata": "Q11664502"
     },
@@ -11688,8 +11689,7 @@
       }
     ],
     "status": "published",
-    "updated_at": "2026-09-28",
-    "season_images": {}
+    "updated_at": "2026-09-28"
   },
   {
     "id": "wd-Q11664579",
@@ -11862,6 +11862,16 @@
         "height": 3017
       }
     ],
+    "season_images": {
+      "panorama": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Takashima_aerial_shot.jpg/960px-Takashima_aerial_shot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "author": "ブルーノ・プラス",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Takashima_aerial_shot.jpg",
+        "width": 3015,
+        "height": 2261
+      }
+    },
     "external_ids": {
       "wikidata": "Q11669597"
     },
@@ -11876,17 +11886,7 @@
       }
     ],
     "status": "published",
-    "updated_at": "2026-09-28",
-    "season_images": {
-      "panorama": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Takashima_aerial_shot.jpg/960px-Takashima_aerial_shot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "author": "ブルーノ・プラス",
-        "license": "CC BY-SA 4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Takashima_aerial_shot.jpg",
-        "width": 3015,
-        "height": 2261
-      }
-    }
+    "updated_at": "2026-09-28"
   },
   {
     "id": "wd-Q11671804",
@@ -15416,6 +15416,16 @@
         "height": 3056
       }
     ],
+    "season_images": {
+      "winter": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Matsue_Castle_Keep_Tower_20170126-1.jpg/960px-Matsue_Castle_Keep_Tower_20170126-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "author": "Suicasmo",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Matsue_Castle_Keep_Tower_20170126-1.jpg",
+        "width": 5184,
+        "height": 3456
+      }
+    },
     "external_ids": {
       "wikidata": "Q151776",
       "osm": "way/299654325"
@@ -15431,28 +15441,15 @@
       }
     ],
     "status": "published",
-    "updated_at": "2026-10-02",
-    "season_images": {
-      "winter": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Matsue_Castle_Keep_Tower_20170126-1.jpg/960px-Matsue_Castle_Keep_Tower_20170126-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "author": "Suicasmo",
-        "license": "CC BY-SA 4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Matsue_Castle_Keep_Tower_20170126-1.jpg",
-        "width": 5184,
-        "height": 3456
-      }
-    }
+    "updated_at": "2026-10-02"
   },
   {
     "id": "wd-Q16092819",
     "name": {
       "ja": "独島のマサキ",
-      "kana": "とくとのまさき",
-      "romaji": "Tokutonomasaki",
       "zh_tw": "獨島",
       "en": "Dokdo Perpetual Tree"
     },
-    "kana_source": "wikipedia",
     "location": {
       "lat": 37.240556,
       "lng": 131.869722
@@ -15465,11 +15462,11 @@
     "featured": false,
     "score": 36.24,
     "summary": {
-      "text": "独島のマサキ（とくとのマサキ、韓:독도 사철나무）は、大韓民国が実効支配し、日本が領有権を主張する竹島（韓国名:独島、독도）にあるマサキの木。韓国側の慶尚北道が2008年に保護樹木に指定し、その後2012年10月5日には大韓民国指定天然記念物に指定された。",
+      "text": "竹島のマサキ（たけしまのマサキ、韓:독도 사철나무）は、大韓民国が実効支配し、日本が領有権を主張する竹島（韓国名:独島、독도）にあるマサキの木。韓国側の慶尚北道が2008年に保護樹木に指定し、その後2012年10月5日には大韓民国指定天然記念物に指定された。",
       "lang": "ja",
       "source_url": "https://ja.wikipedia.org/wiki/%E7%8B%AC%E5%B3%B6%E3%81%AE%E3%83%9E%E3%82%B5%E3%82%AD",
       "license": "CC BY-SA 4.0",
-      "fetched_at": "2026-09-28"
+      "fetched_at": "2026-12-07"
     },
     "images": [
       {
@@ -15538,6 +15535,7 @@
         "height": 2438
       }
     ],
+    "season_images": {},
     "external_ids": {
       "wikidata": "Q1619446",
       "osm": "way/1219746865"
@@ -15553,8 +15551,7 @@
       }
     ],
     "status": "published",
-    "updated_at": "2026-09-28",
-    "season_images": {}
+    "updated_at": "2026-09-28"
   },
   {
     "id": "wd-Q17222556",
@@ -15714,6 +15711,7 @@
         "height": 4000
       }
     ],
+    "season_images": {},
     "external_ids": {
       "wikidata": "Q174139",
       "osm": "node/1184306054"
@@ -15733,8 +15731,7 @@
       }
     ],
     "status": "published",
-    "updated_at": "2026-09-28",
-    "season_images": {}
+    "updated_at": "2026-09-28"
   },
   {
     "id": "wd-Q1778875",
@@ -15785,6 +15782,7 @@
         "height": 2130
       }
     ],
+    "season_images": {},
     "external_ids": {
       "wikidata": "Q1778875",
       "osm": "way/317465585"
@@ -15800,8 +15798,7 @@
       }
     ],
     "status": "published",
-    "updated_at": "2026-09-28",
-    "season_images": {}
+    "updated_at": "2026-09-28"
   },
   {
     "id": "wd-Q18990378",
@@ -15958,6 +15955,16 @@
         "height": 3486
       }
     ],
+    "season_images": {
+      "panorama": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Dokdo_20080628-panorama.jpg/960px-Dokdo_20080628-panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "author": "머찐만두 at Naver",
+        "license": "CC BY-SA 2.0 kr",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dokdo_20080628-panorama.jpg",
+        "width": 977,
+        "height": 376
+      }
+    },
     "external_ids": {
       "wikidata": "Q20317"
     },
@@ -15972,17 +15979,7 @@
       }
     ],
     "status": "published",
-    "updated_at": "2026-09-28",
-    "season_images": {
-      "panorama": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Dokdo_20080628-panorama.jpg/960px-Dokdo_20080628-panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "author": "머찐만두 at Naver",
-        "license": "CC BY-SA 2.0 kr",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Dokdo_20080628-panorama.jpg",
-        "width": 977,
-        "height": 376
-      }
-    }
+    "updated_at": "2026-09-28"
   },
   {
     "id": "wd-Q21583279",
@@ -16258,6 +16255,7 @@
         "height": 3240
       }
     ],
+    "season_images": {},
     "external_ids": {
       "wikidata": "Q21653806"
     },
@@ -16272,8 +16270,7 @@
       }
     ],
     "status": "published",
-    "updated_at": "2026-09-28",
-    "season_images": {}
+    "updated_at": "2026-09-28"
   },
   {
     "id": "wd-Q21654947",
@@ -16677,6 +16674,16 @@
         "height": 2136
       }
     ],
+    "season_images": {
+      "winter": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Matsue_Castle_in_2013-12-28_No%2C12.JPG/960px-Matsue_Castle_in_2013-12-28_No%2C12.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "author": "Mti",
+        "license": "CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Matsue_Castle_in_2013-12-28_No,12.JPG",
+        "width": 2304,
+        "height": 1536
+      }
+    },
     "external_ids": {
       "wikidata": "Q22120369",
       "osm": "way/412916160"
@@ -16692,17 +16699,7 @@
       }
     ],
     "status": "published",
-    "updated_at": "2026-09-28",
-    "season_images": {
-      "winter": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Matsue_Castle_in_2013-12-28_No%2C12.JPG/960px-Matsue_Castle_in_2013-12-28_No%2C12.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "author": "Mti",
-        "license": "CC BY-SA 3.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Matsue_Castle_in_2013-12-28_No,12.JPG",
-        "width": 2304,
-        "height": 1536
-      }
-    }
+    "updated_at": "2026-09-28"
   },
   {
     "id": "wd-Q24863642",
@@ -16988,22 +16985,6 @@
         "height": 1800
       }
     ],
-    "external_ids": {
-      "wikidata": "Q2655425",
-      "osm": "way/127302818"
-    },
-    "sources": [
-      {
-        "url": "https://www.wikidata.org/wiki/Q2655425",
-        "fetched_at": "2026-09-28"
-      },
-      {
-        "url": "https://www.openstreetmap.org/way/127302818",
-        "fetched_at": "2026-09-28"
-      }
-    ],
-    "status": "published",
-    "updated_at": "2026-09-28",
     "season_images": {
       "winter": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Shimane_Art_Museum_in_2013.JPG/960px-Shimane_Art_Museum_in_2013.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -17021,7 +17002,23 @@
         "width": 8192,
         "height": 1856
       }
-    }
+    },
+    "external_ids": {
+      "wikidata": "Q2655425",
+      "osm": "way/127302818"
+    },
+    "sources": [
+      {
+        "url": "https://www.wikidata.org/wiki/Q2655425",
+        "fetched_at": "2026-09-28"
+      },
+      {
+        "url": "https://www.openstreetmap.org/way/127302818",
+        "fetched_at": "2026-09-28"
+      }
+    ],
+    "status": "published",
+    "updated_at": "2026-09-28"
   },
   {
     "id": "wd-Q28682860",
@@ -17557,6 +17554,7 @@
         "height": 2912
       }
     ],
+    "season_images": {},
     "external_ids": {
       "wikidata": "Q3192477",
       "osm": "way/558134534"
@@ -17572,8 +17570,7 @@
       }
     ],
     "status": "published",
-    "updated_at": "2026-09-28",
-    "season_images": {}
+    "updated_at": "2026-09-28"
   },
   {
     "id": "wd-Q3274310",
@@ -17737,6 +17734,7 @@
         "height": 1944
       }
     ],
+    "season_images": {},
     "external_ids": {
       "wikidata": "Q3313076",
       "osm": "way/1221950379"
@@ -17752,8 +17750,7 @@
       }
     ],
     "status": "published",
-    "updated_at": "2026-09-29",
-    "season_images": {}
+    "updated_at": "2026-09-29"
   },
   {
     "id": "wd-Q3329561",
@@ -17796,22 +17793,6 @@
         "height": 3000
       }
     ],
-    "external_ids": {
-      "wikidata": "Q3329561",
-      "osm": "way/1381640051"
-    },
-    "sources": [
-      {
-        "url": "https://www.wikidata.org/wiki/Q3329561",
-        "fetched_at": "2026-09-28"
-      },
-      {
-        "url": "https://www.openstreetmap.org/way/1381640051",
-        "fetched_at": "2026-09-28"
-      }
-    ],
-    "status": "published",
-    "updated_at": "2026-09-28",
     "season_images": {
       "winter": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/The_gardens_of_the_Adachi_Museum_of_Art_20170127.jpg/960px-The_gardens_of_the_Adachi_Museum_of_Art_20170127.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -17829,7 +17810,23 @@
         "width": 10798,
         "height": 2322
       }
-    }
+    },
+    "external_ids": {
+      "wikidata": "Q3329561",
+      "osm": "way/1381640051"
+    },
+    "sources": [
+      {
+        "url": "https://www.wikidata.org/wiki/Q3329561",
+        "fetched_at": "2026-09-28"
+      },
+      {
+        "url": "https://www.openstreetmap.org/way/1381640051",
+        "fetched_at": "2026-09-28"
+      }
+    ],
+    "status": "published",
+    "updated_at": "2026-09-28"
   },
   {
     "id": "wd-Q3461072",
@@ -17872,6 +17869,7 @@
         "height": 2592
       }
     ],
+    "season_images": {},
     "external_ids": {
       "wikidata": "Q3461072",
       "osm": "way/627750535"
@@ -17891,8 +17889,7 @@
       }
     ],
     "status": "published",
-    "updated_at": "2026-09-28",
-    "season_images": {}
+    "updated_at": "2026-09-28"
   },
   {
     "id": "wd-Q3514711",
@@ -17932,6 +17929,7 @@
         "height": 2664
       }
     ],
+    "season_images": {},
     "external_ids": {
       "wikidata": "Q3514711"
     },
@@ -17942,8 +17940,7 @@
       }
     ],
     "status": "published",
-    "updated_at": "2026-09-28",
-    "season_images": {}
+    "updated_at": "2026-09-28"
   },
   {
     "id": "wd-Q3517478",
@@ -18046,6 +18043,7 @@
         "height": 2592
       }
     ],
+    "season_images": {},
     "external_ids": {
       "wikidata": "Q3571285",
       "osm": "way/1297681493"
@@ -18061,8 +18059,7 @@
       }
     ],
     "status": "published",
-    "updated_at": "2026-09-28",
-    "season_images": {}
+    "updated_at": "2026-09-28"
   },
   {
     "id": "wd-Q3623017",
@@ -18102,6 +18099,16 @@
         "height": 480
       }
     ],
+    "season_images": {
+      "panorama": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/20090923%E9%9A%A0%E5%B2%90%E8%AB%B8%E5%B3%B6.jpg/960px-20090923%E9%9A%A0%E5%B2%90%E8%AB%B8%E5%B3%B6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "author": "BehBeh",
+        "license": "CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:20090923%E9%9A%A0%E5%B2%90%E8%AB%B8%E5%B3%B6.jpg",
+        "width": 1202,
+        "height": 960
+      }
+    },
     "external_ids": {
       "wikidata": "Q3623017"
     },
@@ -18112,17 +18119,7 @@
       }
     ],
     "status": "published",
-    "updated_at": "2026-09-28",
-    "season_images": {
-      "panorama": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/20090923%E9%9A%A0%E5%B2%90%E8%AB%B8%E5%B3%B6.jpg/960px-20090923%E9%9A%A0%E5%B2%90%E8%AB%B8%E5%B3%B6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "author": "BehBeh",
-        "license": "CC BY-SA 3.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:20090923%E9%9A%A0%E5%B2%90%E8%AB%B8%E5%B3%B6.jpg",
-        "width": 1202,
-        "height": 960
-      }
-    }
+    "updated_at": "2026-09-28"
   },
   {
     "id": "wd-Q38278628",
@@ -18227,6 +18224,7 @@
         "height": 768
       }
     ],
+    "season_images": {},
     "external_ids": {
       "wikidata": "Q4179256"
     },
@@ -18237,8 +18235,7 @@
       }
     ],
     "status": "published",
-    "updated_at": "2026-09-28",
-    "season_images": {}
+    "updated_at": "2026-09-28"
   },
   {
     "id": "wd-Q43593632",
@@ -18520,6 +18517,16 @@
         "height": 2048
       }
     ],
+    "season_images": {
+      "panorama": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Shimane_museum_of_Ancient_Izumo_%2C_%E5%B3%B6%E6%A0%B9%E7%9C%8C%E7%AB%8B%E5%8F%A4%E4%BB%A3%E5%87%BA%E9%9B%B2%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8_-_panoramio.jpg/960px-Shimane_museum_of_Ancient_Izumo_%2C_%E5%B3%B6%E6%A0%B9%E7%9C%8C%E7%AB%8B%E5%8F%A4%E4%BB%A3%E5%87%BA%E9%9B%B2%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "author": "z tanuki",
+        "license": "CC BY 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Shimane_museum_of_Ancient_Izumo_,_%E5%B3%B6%E6%A0%B9%E7%9C%8C%E7%AB%8B%E5%8F%A4%E4%BB%A3%E5%87%BA%E9%9B%B2%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8_-_panoramio.jpg",
+        "width": 4134,
+        "height": 900
+      }
+    },
     "external_ids": {
       "wikidata": "Q4802099",
       "osm": "way/413140682"
@@ -18535,17 +18542,7 @@
       }
     ],
     "status": "published",
-    "updated_at": "2026-09-28",
-    "season_images": {
-      "panorama": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Shimane_museum_of_Ancient_Izumo_%2C_%E5%B3%B6%E6%A0%B9%E7%9C%8C%E7%AB%8B%E5%8F%A4%E4%BB%A3%E5%87%BA%E9%9B%B2%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8_-_panoramio.jpg/960px-Shimane_museum_of_Ancient_Izumo_%2C_%E5%B3%B6%E6%A0%B9%E7%9C%8C%E7%AB%8B%E5%8F%A4%E4%BB%A3%E5%87%BA%E9%9B%B2%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "author": "z tanuki",
-        "license": "CC BY 3.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Shimane_museum_of_Ancient_Izumo_,_%E5%B3%B6%E6%A0%B9%E7%9C%8C%E7%AB%8B%E5%8F%A4%E4%BB%A3%E5%87%BA%E9%9B%B2%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8_-_panoramio.jpg",
-        "width": 4134,
-        "height": 900
-      }
-    }
+    "updated_at": "2026-09-28"
   },
   {
     "id": "wd-Q483146",
@@ -18571,11 +18568,11 @@
     "featured": true,
     "score": 88.93,
     "summary": {
-      "text": "隱岐群島，亦稱隱岐島，是位於日本島根半島北方約50公里的群島，總面積345.73平方公里，行政區劃分屬於島根縣隱岐郡下的3町1村。",
+      "text": "隱岐諸島，亦稱隱岐群島或隱岐島，是位於日本島根半島北方約50公里的群島，總面積345.73平方公里，行政區劃分屬於島根縣隱岐郡下的3町1村。",
       "lang": "zh",
-      "source_url": "https://zh.wikipedia.org/wiki/%E9%9A%B1%E5%B2%90%E7%BE%A4%E5%B3%B6",
+      "source_url": "https://zh.wikipedia.org/wiki/%E9%9A%B1%E5%B2%90%E8%AB%B8%E5%B3%B6",
       "license": "CC BY-SA 4.0",
-      "fetched_at": "2026-09-29"
+      "fetched_at": "2026-12-07"
     },
     "images": [
       {
@@ -18587,6 +18584,16 @@
         "height": 2400
       }
     ],
+    "season_images": {
+      "panorama": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/20090923%E9%9A%A0%E5%B2%90%E8%AB%B8%E5%B3%B6.jpg/960px-20090923%E9%9A%A0%E5%B2%90%E8%AB%B8%E5%B3%B6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "author": "BehBeh",
+        "license": "CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:20090923%E9%9A%A0%E5%B2%90%E8%AB%B8%E5%B3%B6.jpg",
+        "width": 1202,
+        "height": 960
+      }
+    },
     "external_ids": {
       "wikidata": "Q483146"
     },
@@ -18601,17 +18608,7 @@
       }
     ],
     "status": "published",
-    "updated_at": "2026-09-29",
-    "season_images": {
-      "panorama": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/20090923%E9%9A%A0%E5%B2%90%E8%AB%B8%E5%B3%B6.jpg/960px-20090923%E9%9A%A0%E5%B2%90%E8%AB%B8%E5%B3%B6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "author": "BehBeh",
-        "license": "CC BY-SA 3.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:20090923%E9%9A%A0%E5%B2%90%E8%AB%B8%E5%B3%B6.jpg",
-        "width": 1202,
-        "height": 960
-      }
-    }
+    "updated_at": "2026-09-29"
   },
   {
     "id": "wd-Q48752629",
@@ -18735,11 +18732,11 @@
     "featured": false,
     "score": 55.06,
     "summary": {
-      "text": "西之島為位於日本靠日本海側隱岐群島的島嶼，行政區劃屬於島根縣隱岐郡西之島町，島上現居住人口約3,400人。",
+      "text": "西之島為位於日本靠日本海側隱岐諸島的島嶼，行政區劃屬於島根縣隱岐郡西之島町，島上現居住人口約3,400人。",
       "lang": "zh",
-      "source_url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E4%B9%8B%E5%B3%B6_%28%E9%9A%B1%E5%B2%90%E7%BE%A4%E5%B3%B6%29",
+      "source_url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E4%B9%8B%E5%B3%B6_%28%E9%9A%B1%E5%B2%90%E8%AB%B8%E5%B3%B6%29",
       "license": "CC BY-SA 4.0",
-      "fetched_at": "2026-09-28"
+      "fetched_at": "2026-12-07"
     },
     "images": [
       {
@@ -18751,6 +18748,16 @@
         "height": 420
       }
     ],
+    "season_images": {
+      "panorama": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/20080720OkiNishiNoShima.jpg/960px-20080720OkiNishiNoShima.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "author": "BehBeh",
+        "license": "CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:20080720OkiNishiNoShima.jpg",
+        "width": 1280,
+        "height": 960
+      }
+    },
     "external_ids": {
       "wikidata": "Q5004035"
     },
@@ -18761,17 +18768,7 @@
       }
     ],
     "status": "published",
-    "updated_at": "2026-09-28",
-    "season_images": {
-      "panorama": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/20080720OkiNishiNoShima.jpg/960px-20080720OkiNishiNoShima.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "author": "BehBeh",
-        "license": "CC BY-SA 3.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:20080720OkiNishiNoShima.jpg",
-        "width": 1280,
-        "height": 960
-      }
-    }
+    "updated_at": "2026-09-28"
   },
   {
     "id": "wd-Q5508550",
@@ -18813,6 +18810,16 @@
         "height": 2448
       }
     ],
+    "season_images": {
+      "panorama": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Hinomisaki-jinja_and_Fumi_Island_Aerial_photograph1976.jpg/960px-Hinomisaki-jinja_and_Fumi_Island_Aerial_photograph1976.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "author": "国土地理院",
+        "license": "Attribution",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hinomisaki-jinja_and_Fumi_Island_Aerial_photograph1976.jpg",
+        "width": 1800,
+        "height": 1145
+      }
+    },
     "external_ids": {
       "wikidata": "Q5508550"
     },
@@ -18827,17 +18834,7 @@
       }
     ],
     "status": "published",
-    "updated_at": "2026-09-28",
-    "season_images": {
-      "panorama": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Hinomisaki-jinja_and_Fumi_Island_Aerial_photograph1976.jpg/960px-Hinomisaki-jinja_and_Fumi_Island_Aerial_photograph1976.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "author": "国土地理院",
-        "license": "Attribution",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Hinomisaki-jinja_and_Fumi_Island_Aerial_photograph1976.jpg",
-        "width": 1800,
-        "height": 1145
-      }
-    }
+    "updated_at": "2026-09-28"
   },
   {
     "id": "wd-Q55522257",
@@ -19096,6 +19093,7 @@
         "height": 4000
       }
     ],
+    "season_images": {},
     "external_ids": {
       "wikidata": "Q55530176",
       "osm": "node/1423618360"
@@ -19111,8 +19109,7 @@
       }
     ],
     "status": "published",
-    "updated_at": "2026-09-28",
-    "season_images": {}
+    "updated_at": "2026-09-28"
   },
   {
     "id": "wd-Q55530278",
@@ -19840,6 +19837,16 @@
         "height": 3648
       }
     ],
+    "season_images": {
+      "panorama": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Izumo_grand_shrine_-_2022_oct_2_various_01_24_08_580000.jpeg/960px-Izumo_grand_shrine_-_2022_oct_2_various_01_24_08_580000.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "author": "Nesnad",
+        "license": "CC BY 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Izumo_grand_shrine_-_2022_oct_2_various_01_24_08_580000.jpeg",
+        "width": 10198,
+        "height": 1669
+      }
+    },
     "external_ids": {
       "wikidata": "Q696362",
       "osm": "way/52958212"
@@ -19855,17 +19862,7 @@
       }
     ],
     "status": "published",
-    "updated_at": "2026-09-28",
-    "season_images": {
-      "panorama": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Izumo_grand_shrine_-_2022_oct_2_various_01_24_08_580000.jpeg/960px-Izumo_grand_shrine_-_2022_oct_2_various_01_24_08_580000.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "author": "Nesnad",
-        "license": "CC BY 4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Izumo_grand_shrine_-_2022_oct_2_various_01_24_08_580000.jpeg",
-        "width": 10198,
-        "height": 1669
-      }
-    }
+    "updated_at": "2026-09-28"
   },
   {
     "id": "wd-Q8191829",
@@ -19914,6 +19911,7 @@
         "height": 1800
       }
     ],
+    "season_images": {},
     "external_ids": {
       "wikidata": "Q8191829"
     },
@@ -19928,8 +19926,7 @@
       }
     ],
     "status": "published",
-    "updated_at": "2026-09-28",
-    "season_images": {}
+    "updated_at": "2026-09-28"
   },
   {
     "id": "wd-Q82764063",
@@ -20026,6 +20023,7 @@
         "height": 1536
       }
     ],
+    "season_images": {},
     "external_ids": {
       "wikidata": "Q846305",
       "osm": "node/2460030752"
@@ -20045,8 +20043,7 @@
       }
     ],
     "status": "published",
-    "updated_at": "2026-09-28",
-    "season_images": {}
+    "updated_at": "2026-09-28"
   },
   {
     "id": "wd-Q89762096",
