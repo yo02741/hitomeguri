@@ -210,6 +210,27 @@
     "updated_at": "2026-12-03T10:43:31+00:00"
   },
   {
+    "id": "jma-ichou-2026-銚子",
+    "kind": "seasonal",
+    "category": "autumn_leaves",
+    "brand": "気象庁",
+    "title": {
+      "ja": "銚子　いちょう黄葉",
+      "zh_tw": "銚子 銀杏轉黃"
+    },
+    "summary_zh": "銚子的氣象台 12月11日 觀測到銀杏轉黃，比平年晚 11 天。",
+    "scope": "regional",
+    "prefectures": [
+      "chiba"
+    ],
+    "valid_from": "2026-12-11",
+    "valid_to": "2026-12-25",
+    "relevance": 0.0,
+    "source_url": "https://www.data.jma.go.jp/sakura/data/phn_012.html",
+    "source_label": "出典：気象庁ホームページ（生物季節観測）を加工して作成",
+    "updated_at": "2026-12-12T01:56:21+00:00"
+  },
+  {
     "id": "jma-kaede-2026-下関",
     "kind": "seasonal",
     "category": "autumn_leaves",
@@ -250,6 +271,27 @@
     "source_url": "https://www.data.jma.go.jp/sakura/data/phn_014.html",
     "source_label": "出典：気象庁ホームページ（生物季節観測）を加工して作成",
     "updated_at": "2026-12-08T20:55:38+00:00"
+  },
+  {
+    "id": "jma-kaede-2026-佐賀",
+    "kind": "seasonal",
+    "category": "autumn_leaves",
+    "brand": "気象庁",
+    "title": {
+      "ja": "佐賀　かえで紅葉",
+      "zh_tw": "佐賀 楓葉轉紅"
+    },
+    "summary_zh": "佐賀的氣象台 12月11日 觀測到楓葉轉紅，比平年晚 11 天。",
+    "scope": "regional",
+    "prefectures": [
+      "saga"
+    ],
+    "valid_from": "2026-12-11",
+    "valid_to": "2026-12-25",
+    "relevance": 0.0,
+    "source_url": "https://www.data.jma.go.jp/sakura/data/phn_014.html",
+    "source_label": "出典：気象庁ホームページ（生物季節観測）を加工して作成",
+    "updated_at": "2026-12-12T01:56:21+00:00"
   },
   {
     "id": "jma-kaede-2026-前橋",
