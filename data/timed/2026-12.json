@@ -441,6 +441,27 @@
     "updated_at": "2026-12-04T17:28:05+00:00"
   },
   {
+    "id": "jma-kaede-2026-横浜",
+    "kind": "seasonal",
+    "category": "autumn_leaves",
+    "brand": "気象庁",
+    "title": {
+      "ja": "横浜　かえで紅葉",
+      "zh_tw": "横浜 楓葉轉紅"
+    },
+    "summary_zh": "横浜的氣象台 12月20日 觀測到楓葉轉紅，比平年晚 6 天。",
+    "scope": "regional",
+    "prefectures": [
+      "kanagawa"
+    ],
+    "valid_from": "2026-12-20",
+    "valid_to": "2027-01-03",
+    "relevance": 0.0,
+    "source_url": "https://www.data.jma.go.jp/sakura/data/phn_014.html",
+    "source_label": "出典：気象庁ホームページ（生物季節観測）を加工して作成",
+    "updated_at": "2026-12-21T18:15:22+00:00"
+  },
+  {
     "id": "jma-kaede-2026-熊谷",
     "kind": "seasonal",
     "category": "autumn_leaves",
