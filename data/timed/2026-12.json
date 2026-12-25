@@ -462,6 +462,27 @@
     "updated_at": "2026-12-21T18:15:22+00:00"
   },
   {
+    "id": "jma-kaede-2026-熊本",
+    "kind": "seasonal",
+    "category": "autumn_leaves",
+    "brand": "気象庁",
+    "title": {
+      "ja": "熊本　かえで紅葉",
+      "zh_tw": "熊本 楓葉轉紅"
+    },
+    "summary_zh": "熊本的氣象台 12月24日 觀測到楓葉轉紅，比平年晚 22 天。",
+    "scope": "regional",
+    "prefectures": [
+      "kumamoto"
+    ],
+    "valid_from": "2026-12-24",
+    "valid_to": "2027-01-07",
+    "relevance": 0.0,
+    "source_url": "https://www.data.jma.go.jp/sakura/data/phn_014.html",
+    "source_label": "出典：気象庁ホームページ（生物季節観測）を加工して作成",
+    "updated_at": "2026-12-25T16:00:29+00:00"
+  },
+  {
     "id": "jma-kaede-2026-熊谷",
     "kind": "seasonal",
     "category": "autumn_leaves",
